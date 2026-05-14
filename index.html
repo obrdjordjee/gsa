@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="description" content="An interactive essay on Albert Camus, the absurd, revolt, and the Mediterranean light. Quotes, lesser-known stories, and small hidden things to find." />
+<meta name="theme-color" content="#0b0b0d" />
+<title>Camus &mdash; A Light in the Absurd</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="styles.css" />
+<link rel="icon" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><circle cx='32' cy='32' r='22' fill='%23e8c47a'/><circle cx='32' cy='32' r='8' fill='%230b0b0d'/></svg>" />
+</head>
+<body>
+
+<!-- ::::::::::::::::: GRAIN + VIGNETTE ::::::::::::::::: -->
+<div class="grain" aria-hidden="true"></div>
+<div class="vignette" aria-hidden="true"></div>
+
+<!-- ::::::::::::::::: CUSTOM CURSOR ::::::::::::::::: -->
+<div class="cursor" id="cursor" aria-hidden="true">
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+</div>
+
+<!-- ::::::::::::::::: PROGRESS LINE ::::::::::::::::: -->
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<!-- ::::::::::::::::: NAV ::::::::::::::::: -->
+<header class="nav">
+  <a class="brand" href="#top" aria-label="Home">
+    <span class="brand-mark">A&middot;C</span>
+    <span class="brand-name">Albert Camus <em>1913 &mdash; 1960</em></span>
+  </a>
+  <nav class="nav-links" aria-label="Primary">
+    <a href="#life">Life</a>
+    <a href="#absurd">The Absurd</a>
+    <a href="#works">Works</a>
+    <a href="#voices">Voices</a>
+    <a href="#lesser">Less Known</a>
+    <a href="#revolt">Revolt</a>
+  </nav>
+  <button class="theme-toggle" id="themeToggle" aria-label="Toggle light">
+    <span class="sun"></span>
+  </button>
+</header>
+
+<main id="top">
+
+  <!-- ::::::::::::::::: HERO ::::::::::::::::: -->
+  <section class="hero" id="hero">
+    <div class="sun-disc" aria-hidden="true"></div>
+    <div class="sea" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span>
+    </div>
+
+    <div class="hero-inner">
+      <p class="kicker">an essay in light &amp; shadow</p>
+      <h1 class="title">
+        <span class="line"><span class="reveal">In the depth of winter,</span></span>
+        <span class="line"><span class="reveal">I finally learned that within me</span></span>
+        <span class="line"><span class="reveal">there lay an <em>invincible summer</em>.</span></span>
+      </h1>
+      <p class="attrib">&mdash; Albert Camus, <i>Return to Tipasa</i>, 1952</p>
+
+      <a href="#life" class="enter">
+        <span>enter the absurd</span>
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 4v15m0 0l-6-6m6 6l6-6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+      </a>
+    </div>
+
+    <p class="hint" id="hint">
+      <kbd>?</kbd> press for secrets &middot; some things hide where you don't look
+    </p>
+  </section>
+
+  <!-- ::::::::::::::::: LIFE / TIMELINE ::::::::::::::::: -->
+  <section class="section" id="life">
+    <header class="section-head">
+      <span class="num">I.</span>
+      <h2>A boy from Mondovi</h2>
+      <p class="dek">
+        Born poor in French Algeria, raised by a deaf mother who could barely read,
+        Camus carried the Mediterranean inside him until the day a tree on a wet road
+        in Villeblevin stopped his sentence mid&hyphen;word.
+      </p>
+    </header>
+
+    <ol class="timeline">
+      <li><time>1913</time><h3>Mondovi, Algeria</h3><p>Born November 7 to a French-Algerian family. His father dies the next year at the Battle of the Marne; Albert never knew him.</p></li>
+      <li><time>1923</time><h3>The teacher</h3><p>Louis Germain notices the brilliant kid in the slum and pushes him toward a scholarship. Camus will dedicate his Nobel speech to him.</p></li>
+      <li><time>1930</time><h3>Tuberculosis</h3><p>At 17 he coughs blood. The disease will return for his entire life and end his football career as a goalkeeper for Racing Universitaire d'Alger.</p></li>
+      <li><time>1942</time><h3>Two books, one war</h3><p><i>The Stranger</i> and <i>The Myth of Sisyphus</i> are published in occupied Paris. He smuggles manuscripts past the Nazi censor.</p></li>
+      <li><time>1943</time><h3>Combat</h3><p>Editor of the Resistance newspaper <i>Combat</i>. Writes anonymous editorials at night while German tanks roll outside.</p></li>
+      <li><time>1947</time><h3>The Plague</h3><p>An allegory of occupation. Sells 100,000 copies in months. Saint&hyphen;Exupery is dead, Sartre is louder, but France reads Camus.</p></li>
+      <li><time>1957</time><h3>Stockholm</h3><p>Wins the Nobel at 44 &mdash; the second youngest ever. He writes to Louis Germain the next day: <q>without you, none of this.</q></p></li>
+      <li><time>1960</time><h3>Villeblevin</h3><p>January 4. A Facel Vega skids into a plane tree. In the mud they find an unfinished manuscript: <i>Le Premier Homme</i>. And an unused train ticket in his pocket.</p></li>
+    </ol>
+  </section>
+
+  <!-- ::::::::::::::::: THE ABSURD ::::::::::::::::: -->
+  <section class="section absurd" id="absurd">
+    <header class="section-head">
+      <span class="num">II.</span>
+      <h2>The Absurd, briefly</h2>
+      <p class="dek">
+        The world is silent. We ask it for meaning. The collision of those two facts
+        is what Camus calls <em>the absurd</em>. Not despair &mdash; a starting line.
+      </p>
+    </header>
+
+    <div class="absurd-grid">
+      <article class="card">
+        <h3>1. The silence of the world</h3>
+        <p>The universe does not answer. It is not hostile; it is indifferent. To pretend otherwise is what Camus calls <i>philosophical suicide</i>.</p>
+      </article>
+      <article class="card">
+        <h3>2. The human demand</h3>
+        <p>And yet we keep asking: why? what for? The need is not a flaw &mdash; it is what makes us human. The absurd lives in this gap.</p>
+      </article>
+      <article class="card">
+        <h3>3. Three temptations</h3>
+        <p>Most people end the tension by leaping. <b>Suicide</b> kills the question. <b>Religion</b> answers it from outside. Camus refuses both.</p>
+      </article>
+      <article class="card highlight">
+        <h3>4. Lucid revolt</h3>
+        <p>What remains is to live, awake, with the contradiction. To love the world precisely because it owes us nothing. <em>One must imagine Sisyphus happy.</em></p>
+      </article>
+    </div>
+
+    <!-- the boulder -->
+    <figure class="boulder-stage" id="boulder" aria-label="Push the boulder">
+      <div class="hill"></div>
+      <button class="boulder" id="boulderBtn" type="button" aria-label="Push">
+        <span class="rock"></span>
+        <span class="figure"></span>
+      </button>
+      <figcaption>
+        <span id="pushCount">0</span> pushes &middot; <span id="pushMsg">push it.</span>
+      </figcaption>
+    </figure>
+  </section>
+
+  <!-- ::::::::::::::::: WORKS ::::::::::::::::: -->
+  <section class="section" id="works">
+    <header class="section-head">
+      <span class="num">III.</span>
+      <h2>The shelf</h2>
+      <p class="dek">Hover a spine. Camus arranged his work in three cycles: the Absurd, Revolt, and the unfinished Love.</p>
+    </header>
+
+    <div class="shelf" id="shelf">
+      <button class="book" data-cycle="absurd" style="--c:#c97b4a">
+        <span class="spine"><b>The Stranger</b><i>1942</i></span>
+        <span class="open">
+          <h4>L'&Eacute;tranger</h4>
+          <p>Meursault shoots an Arab on a beach because of the sun. The opening line &mdash; <q>Aujourd'hui, maman est morte</q> &mdash; rewires twentieth&hyphen;century prose.</p>
+        </span>
+      </button>
+      <button class="book" data-cycle="absurd" style="--c:#7a8c5f">
+        <span class="spine"><b>Sisyphus</b><i>1942</i></span>
+        <span class="open">
+          <h4>Le Mythe de Sisyphe</h4>
+          <p>The philosophical companion to <i>The Stranger</i>. Begins: <q>There is but one truly serious philosophical problem, and that is suicide.</q></p>
+        </span>
+      </button>
+      <button class="book" data-cycle="absurd" style="--c:#3a4d63">
+        <span class="spine"><b>Caligula</b><i>1944</i></span>
+        <span class="open">
+          <h4>Caligula</h4>
+          <p>An emperor decides the only freedom left is to be impossible. The absurd taken to its tyrannical conclusion &mdash; a warning, not a recipe.</p>
+        </span>
+      </button>
+      <button class="book" data-cycle="revolt" style="--c:#8a3a3a">
+        <span class="spine"><b>The Plague</b><i>1947</i></span>
+        <span class="open">
+          <h4>La Peste</h4>
+          <p>Oran is sealed. A doctor stays. The plague is fascism, is suffering, is everything that besieges a city &mdash; and the answer is the daily, modest fight.</p>
+        </span>
+      </button>
+      <button class="book" data-cycle="revolt" style="--c:#4f5d4a">
+        <span class="spine"><b>The Rebel</b><i>1951</i></span>
+        <span class="open">
+          <h4>L'Homme R&eacute;volt&eacute;</h4>
+          <p>The book that broke his friendship with Sartre. <q>I rebel, therefore we are.</q> Revolt without limits becomes the thing it fought.</p>
+        </span>
+      </button>
+      <button class="book" data-cycle="revolt" style="--c:#2e4254">
+        <span class="spine"><b>The Fall</b><i>1956</i></span>
+        <span class="open">
+          <h4>La Chute</h4>
+          <p>A monologue in an Amsterdam bar by a man who once watched a woman fall into the Seine and did not turn around. His most uncomfortable book.</p>
+        </span>
+      </button>
+      <button class="book" data-cycle="love" style="--c:#b89968">
+        <span class="spine"><b>The First Man</b><i>1960&middot;unfinished</i></span>
+        <span class="open">
+          <h4>Le Premier Homme</h4>
+          <p>The autobiographical novel found in the wreck. Pulled from the mud, deciphered from his notebook, published 34 years later by his daughter.</p>
+        </span>
+      </button>
+    </div>
+  </section>
+
+  <!-- ::::::::::::::::: VOICES (QUOTES) ::::::::::::::::: -->
+  <section class="section voices" id="voices">
+    <header class="section-head">
+      <span class="num">IV.</span>
+      <h2>Voices</h2>
+      <p class="dek">Click the card. Each face turns.</p>
+    </header>
+
+    <div class="quote-deck" id="quoteDeck">
+      <article class="quote-card" tabindex="0">
+        <div class="qc-inner">
+          <div class="qc-front">
+            <blockquote>You will never be happy if you continue to search for what happiness consists of.</blockquote>
+            <cite>&mdash; <i>Notebooks</i>, 1942</cite>
+          </div>
+          <div class="qc-back"><p>Written the year his lungs collapsed again at Le Panelier. He was 29 and stranded in occupied France, separated from his wife.</p></div>
+        </div>
+      </article>
+      <article class="quote-card" tabindex="0">
+        <div class="qc-inner">
+          <div class="qc-front">
+            <blockquote>In the midst of hate, I found there was, within me, an invincible love.</blockquote>
+            <cite>&mdash; <i>Return to Tipasa</i></cite>
+          </div>
+          <div class="qc-back"><p>The famous &laquo;invincible summer&raquo; passage continues for two more sentences most people never quote.</p></div>
+        </div>
+      </article>
+      <article class="quote-card" tabindex="0">
+        <div class="qc-inner">
+          <div class="qc-front">
+            <blockquote>Don't walk in front of me&hellip; I may not follow. Don't walk behind me&hellip; I may not lead. Just walk beside me and be my friend.</blockquote>
+            <cite>&mdash; <span class="strike">Camus</span> probably not</cite>
+          </div>
+          <div class="qc-back"><p>This is the most famous Camus quote on the internet. Camus never wrote it. No one has ever found a source.</p></div>
+        </div>
+      </article>
+      <article class="quote-card" tabindex="0">
+        <div class="qc-inner">
+          <div class="qc-front">
+            <blockquote>The struggle itself toward the heights is enough to fill a man's heart.</blockquote>
+            <cite>&mdash; <i>The Myth of Sisyphus</i></cite>
+          </div>
+          <div class="qc-back"><p>The original French is gentler: <i>la lutte elle-m&ecirc;me vers les sommets suffit &agrave; remplir un c&oelig;ur d'homme</i>. Translators have argued about <i>suffit</i> for 80 years.</p></div>
+        </div>
+      </article>
+      <article class="quote-card" tabindex="0">
+        <div class="qc-inner">
+          <div class="qc-front">
+            <blockquote>What is a rebel? A man who says no.</blockquote>
+            <cite>&mdash; <i>The Rebel</i></cite>
+          </div>
+          <div class="qc-back"><p>And in the next sentence: <q>but whose refusal does not imply renunciation.</q> The whole book lives in that comma.</p></div>
+        </div>
+      </article>
+      <article class="quote-card" tabindex="0">
+        <div class="qc-inner">
+          <div class="qc-front">
+            <blockquote>I would rather live my life as if there is a God and die to find out there isn't, than&hellip;</blockquote>
+            <cite>&mdash; <span class="strike">Camus</span> Pascal, badly remembered</cite>
+          </div>
+          <div class="qc-back"><p>Pascal's wager, smudged through a century of paraphrase. Camus would have hated it &mdash; he refused exactly this kind of bet.</p></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ::::::::::::::::: LESS KNOWN ::::::::::::::::: -->
+  <section class="section lesser" id="lesser">
+    <header class="section-head">
+      <span class="num">V.</span>
+      <h2>Things they don't tell you</h2>
+      <p class="dek">Ten facts that don't fit on a paperback's back cover.</p>
+    </header>
+
+    <ul class="facts">
+      <li><b>He was a goalkeeper.</b> &laquo;Everything I know about morality and the obligations of men, I owe it to football,&raquo; he said. He played for the RUA junior team in Algiers until tuberculosis ended it at 17.</li>
+      <li><b>He hated being called an existentialist.</b> &laquo;I am not a philosopher,&raquo; he repeated. &laquo;I do not believe sufficiently in reason to believe in a system.&raquo; The label stuck anyway.</li>
+      <li><b>He kept a list of women he loved</b> in his notebooks &mdash; pseudonyms, dates, weather. He was married twice and serially unfaithful to both wives. Francine, the second, attempted suicide in 1953.</li>
+      <li><b>He directed plays his whole life.</b> Theatre, not philosophy, was where he said he was happiest. He adapted Faulkner, Dostoevsky, and Calder&oacute;n.</li>
+      <li><b>He almost emigrated to Greece.</b> In 1958 he bought a house in Lourmarin and dreamed of a Mediterranean federation &mdash; Algeria, Spain, Italy, Greece &mdash; outside the Cold War.</li>
+      <li><b>He wrote against the death penalty</b> in <i>R&eacute;flexions sur la guillotine</i> (1957). His grandfather had taken the young Albert to a public execution; his father vomited on the way home and never spoke of it. The image haunted the family.</li>
+      <li><b>The Soviet KGB may have killed him.</b> A 2011 claim by Italian scholar Giovanni Catelli, drawing on Czech poet Jan Zabrana's diary, alleges the 1960 car crash was sabotage in revenge for Camus' defense of Pasternak. Most historians remain skeptical.</li>
+      <li><b>He played jazz piano</b> badly and goal&hyphen;keeper well. He boxed. He skied poorly. He was, by every account, magnetic in a room.</li>
+      <li><b>His last word in print</b> &mdash; the final sentence of <i>Le Premier Homme</i>'s draft &mdash; trails off mid&hyphen;phrase: <q>&hellip;and he, more secret than any of them&hellip;</q></li>
+      <li><b>The unused train ticket.</b> He had planned to take the train back to Paris with his family. At the last moment Michel Gallimard offered a lift in the Facel Vega. The ticket was in his coat when they pulled him from the car.</li>
+    </ul>
+  </section>
+
+  <!-- ::::::::::::::::: REVOLT / FINALE ::::::::::::::::: -->
+  <section class="section revolt" id="revolt">
+    <header class="section-head">
+      <span class="num">VI.</span>
+      <h2>What remains</h2>
+    </header>
+
+    <p class="closing">
+      Camus did not give us a system. He gave us a posture &mdash; awake, unconsoled,
+      tender toward what is. The rock will roll back. We push it again.
+      Not because the gods will reward us. Because it is ours.
+    </p>
+
+    <p class="signature">
+      &laquo; Il faut imaginer Sisyphe heureux. &raquo;
+    </p>
+
+    <footer class="foot">
+      <p>Built as an essay in HTML. No tracking, no fonts you didn't want, no analytics.</p>
+      <p class="hidden-key">try: <kbd>?</kbd> &middot; <kbd>up up down down left right left right b a</kbd> &middot; type <kbd>tipasa</kbd> &middot; type <kbd>sisyphus</kbd> &middot; double&hyphen;click the sun &middot; find the cat</p>
+    </footer>
+  </section>
+
+</main>
+
+<!-- ::::::::::::::::: HIDDEN CAT ::::::::::::::::: -->
+<button id="cat" class="cat" aria-label="A small black cat">
+  <svg viewBox="0 0 64 64" width="38" height="38" aria-hidden="true">
+    <path d="M10 50 L14 22 L24 32 L40 32 L50 22 L54 50 Z" fill="#0b0b0d"/>
+    <circle cx="24" cy="40" r="2" fill="#e8c47a"/>
+    <circle cx="40" cy="40" r="2" fill="#e8c47a"/>
+  </svg>
+</button>
+
+<!-- ::::::::::::::::: SECRET PANEL ::::::::::::::::: -->
+<aside class="secret" id="secret" aria-hidden="true">
+  <button class="secret-close" id="secretClose" aria-label="Close">&times;</button>
+  <div class="secret-inner">
+    <p class="secret-eyebrow" id="secretEyebrow">an unused ticket</p>
+    <h3 id="secretTitle">Paris &mdash; Lourmarin, 4 January 1960</h3>
+    <p id="secretBody">In his coat pocket they found a return ticket he had decided, at the last hour, not to use. He took the car instead. The ticket survives. The sentence he was writing does not.</p>
+    <p class="secret-meta" id="secretMeta">&mdash; from the Fonds Camus, Aix-en-Provence</p>
+  </div>
+</aside>
+
+<!-- ::::::::::::::::: HELP / KEYS ::::::::::::::::: -->
+<aside class="help" id="help" aria-hidden="true">
+  <div class="help-card">
+    <h3>Hidden things</h3>
+    <ul>
+      <li><kbd>?</kbd> &middot; this panel</li>
+      <li><kbd>&uarr;&uarr;&darr;&darr;&larr;&rarr;&larr;&rarr;ba</kbd> &middot; the Konami sun</li>
+      <li>type <kbd>tipasa</kbd> &middot; an invincible summer</li>
+      <li>type <kbd>sisyphus</kbd> &middot; push the boulder for me</li>
+      <li>type <kbd>meursault</kbd> &middot; a strange weather</li>
+      <li>double&hyphen;click the sun &middot; an eclipse</li>
+      <li>find the cat &middot; she opens a drawer</li>
+      <li><kbd>esc</kbd> &middot; close anything open</li>
+    </ul>
+    <p class="help-note">&laquo; In the depth of winter, I finally learned&hellip; &raquo;</p>
+  </div>
+</aside>
+
+<script src="script.js" defer></script>
+</body>
+</html>
